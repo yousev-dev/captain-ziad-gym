@@ -1,0 +1,74 @@
+<!doctype html><html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>كابتن زياد | العقل اللي بيبني الجسم</title>
+<link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Cairo:wght@400;600;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet" media="print" onload="this.media='all'"><noscript><link href="https://fonts.googleapis.com/css2?family=Lalezar&family=Cairo:wght@400;600;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet"></noscript>
+<style>
+:root{--ink:#0a0b0c;--panel:#111314;--chalk:#EAE4D6;--saf:#F0A030;--mute:#8d9792;--line:#23292a}
+*{box-sizing:border-box;margin:0}html{background:var(--ink)}
+body{color:var(--chalk);font-family:Cairo,sans-serif;-webkit-font-smoothing:antialiased}
+.d{font-family:Lalezar,Cairo,sans-serif;line-height:1}.n{font-family:'Space Grotesk',sans-serif;direction:ltr;display:inline-block}
+header{position:fixed;inset:0 0 auto 0;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:14px 18px;background:linear-gradient(var(--ink),rgba(10,11,12,0))}
+.brand{font-family:Lalezar;font-size:26px}.brand b{color:var(--saf);font-weight:400}
+.wa{background:var(--saf);color:var(--ink);font-weight:800;font-size:14px;padding:10px 18px;border-radius:40px;text-decoration:none}
+#hero{position:relative;min-height:100svh;padding:110px 22px 40px;background:radial-gradient(120% 70% at 30% 100%,#1c2a28 0,#0a0b0c 60%);overflow:hidden}
+#hero h1{font-size:25vw;line-height:.9;position:relative;z-index:2}#hero h1 span{color:var(--saf);font-size:19vw}
+#hero p{font-size:17px;line-height:1.8;max-width:330px;color:#cfc8b8;margin-top:18px;position:relative;z-index:2}.hk{font-size:12px;letter-spacing:.2em;color:var(--saf)}
+.portrait{position:absolute;left:-6%;bottom:0;width:62%;height:46%;background:linear-gradient(180deg,#26312f,#111716);clip-path:polygon(15% 0,85% 0,100% 100%,0 100%);display:grid;place-items:center;font-size:11px;color:#6f7d79;text-align:center;padding:30px}
+.sd{position:absolute;bottom:18px;right:22px;font-size:12px;color:var(--mute)}
+#coach{padding:80px 22px;background:var(--chalk);color:var(--ink)}#coach h2{font-size:48px;margin:8px 0 14px}#coach p{font-size:17px;line-height:1.9;color:#3b3a35}
+.kick{font:500 12px 'Space Grotesk';letter-spacing:.14em;color:var(--saf);direction:ltr;text-align:right}
+.st{display:flex;gap:22px;margin:26px 0;border-top:2px solid var(--ink);padding-top:16px}.st .n{font-size:42px;font-weight:700}.st small{display:block;font-size:13px;color:#6b685f}
+.cert{border:1px dashed #8d8a7f;padding:18px;font-size:13px;color:#6b685f;text-align:center}
+#scroller{height:calc(var(--vh,100vh)*7)}
+#stage{position:sticky;top:0;height:var(--vh,100vh);display:grid;grid-template-rows:58% 42%;overflow:hidden;background:#0a0b0c}
+#view{position:relative;min-height:0;background:radial-gradient(70% 60% at 50% 45%,#1a2120 0,#0a0b0c 75%)}
+canvas{position:absolute;inset:0;width:100%;height:100%;display:block}
+#load{position:absolute;inset:0;display:grid;place-items:center;color:var(--mute);font-size:14px;z-index:6;background:#0a0b0c;transition:opacity .6s}
+#rail{position:absolute;inset:70px auto 14px 12px;display:flex;flex-direction:column;justify-content:space-between;z-index:5}
+#rail i{display:block;width:7px;height:7px;border-radius:50%;background:#2e3735;transition:.3s}#rail i.on{background:var(--saf);transform:scale(1.5)}
+#panel{background:var(--panel);border-top:1px solid var(--line);padding:14px 20px calc(14px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:8px;overflow:hidden;min-height:0}
+#title{font-size:40px}#txt{font-size:14.5px;line-height:1.65;color:#cfc8b8}
+.big{font-family:'Space Grotesk';font-weight:700;font-size:34px;direction:ltr;line-height:1;color:var(--saf)}.big small{font-size:12px;color:var(--mute);font-weight:500}.lab{font-size:11px;color:var(--mute)}
+.mr{display:flex;gap:18px;align-items:flex-end}
+#gal{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:2px;padding-bottom:4px;scrollbar-width:none}#gal::-webkit-scrollbar{display:none}
+.cs{flex:0 0 auto;scroll-snap-align:start;display:flex;gap:4px;align-items:stretch;background:#0d0f10;border:1px solid var(--line);border-radius:6px;padding:5px}
+.ph{width:56px;height:64px;border-radius:3px;background:repeating-linear-gradient(135deg,#1e2524 0 6px,#171c1b 6px 12px);display:grid;place-items:end center;font-size:9px;color:var(--mute);padding-bottom:3px}
+.cs div.t{padding:2px 6px;font-size:11px;color:#b8b3a6;display:flex;flex-direction:column;justify-content:center;gap:2px;min-width:70px}.cs b{font-family:'Space Grotesk';color:var(--chalk);font-size:15px;direction:ltr;text-align:right}
+#hint{position:absolute;bottom:10px;left:50%;transform:translateX(-50%);font-size:12px;color:var(--mute);z-index:5;transition:.3s}
+#after{background:var(--chalk);color:var(--ink);padding:70px 20px 40px}#after h2{font-size:56px;margin-bottom:6px}#after .sub{color:#4d4b44;margin-bottom:26px}
+.pk{border:2px solid var(--ink);margin-bottom:12px;padding:18px;display:flex;justify-content:space-between;gap:12px;align-items:center}.pk.hl{background:var(--ink);color:var(--chalk)}
+.pk h3{font-family:Lalezar;font-size:32px;font-weight:400}.pk p{font-size:14px;opacity:.75}.pk .pr{font-family:'Space Grotesk';font-weight:700;font-size:24px;direction:ltr;white-space:nowrap}
+.cta{display:block;text-align:center;background:var(--saf);color:var(--ink);font-weight:800;font-size:20px;padding:20px;border-radius:60px;margin-top:22px;text-decoration:none}
+footer{background:var(--ink);color:var(--mute);font-size:12px;padding:20px;text-align:center}
+@media(min-width:900px){
+ #stage{grid-template-rows:none;grid-template-columns:1.15fr 1fr}
+ #panel{border-top:0;border-right:1px solid var(--line);justify-content:center;padding:0 6vw;gap:18px;order:-1}
+ #title{font-size:92px}#txt{font-size:19px;max-width:520px}.big{font-size:64px}.ph{width:96px;height:116px}.cs div.t{font-size:14px}.cs b{font-size:22px}
+ #hero{padding:140px 7vw}#hero h1{font-size:15vw}#hero h1 span{font-size:11vw}.portrait{left:6%;width:34%;height:80%}#coach{padding:110px 12vw}#coach p{max-width:640px}#after{padding:90px 12vw}.pk{max-width:760px}}
+
+.portrait{clip-path:none!important;display:grid;place-items:center;text-align:center;font-size:11px;letter-spacing:.1em;color:#8b8478}
+.portrait::before,.portrait::after{content:"";position:absolute;width:16px;height:16px;border:1px solid var(--saf);opacity:.9}
+.portrait::before{top:0;right:0;border-left:0;border-bottom:0}
+.portrait::after{bottom:0;left:0;border-right:0;border-top:0}
+@media (max-width:760px){.portrait{left:0;right:0;bottom:0;width:auto;height:40%;border:0;border-top:1px dashed rgba(240,160,48,.45);border-radius:0;background:linear-gradient(180deg,rgba(240,160,48,.07),rgba(0,0,0,0) 45%),repeating-linear-gradient(135deg,rgba(255,255,255,.022) 0 2px,transparent 2px 9px);padding:0 24px}}
+@media (min-width:761px){.portrait{left:5%;width:27%;height:62%;bottom:9%;border:1px dashed rgba(240,160,48,.45);border-radius:2px;background:linear-gradient(165deg,rgba(240,160,48,.09),rgba(240,160,48,0) 55%,rgba(0,0,0,.3))}}
+</style>
+
+</head><body>
+<header><div class="brand">كابتن <b>زياد</b></div><a class="wa" href="#book">احجز على واتساب</a></header>
+<section id="hero"><div class="hk n">CAPTAIN ZIAD · CAIRO</div><h1 class="d">الكابتن<br><span>هو العقل.</span></h1><p>جسمك بيتبني بنظام. أنا اللي بوجّهه، جزء جزء، من أسلوب حياة قديم لجسم تحبه.</p><div class="portrait">[ صورة الكابتن · قص بدون خلفية ]</div><div class="sd">اسكرول ↓</div></section>
+<section id="coach"><div class="kick" style="color:#a86a10">WHO IS THE COACH</div><h2 class="d">مين هو كابتن زياد؟</h2><p>9 سنين في الحديد. مش بعدّ عدّات، بقرا جسمك وبوجّهه. اشتغلت مع مبتدئين وناس عايزة تغيّر حياتها، وكل واحد له خطة مش منسوخة.</p><div class="st"><div><span class="n">9</span><small>سنين خبرة</small></div><div><span class="n">320+</span><small>عميل</small></div><div><span class="n">12</span><small>أسبوع للنتيجة</small></div></div><div class="cert">[ شهادات الكابتن ]</div></section>
+<div id="scroller"><div id="stage"><div id="view"><canvas id="c"></canvas><div id="rail"></div><div id="load">جاري تحميل الجسم…</div><div id="hint">اسكرول ↓</div></div>
+<div id="panel"><div class="kick" id="kick"></div><div id="title" class="d"></div><div id="txt"></div><div class="mr" id="met"></div><div id="gal"></div></div></div></div>
+<section id="after"><div class="kick" style="color:#a86a10">PACKAGES</div><h2 class="d">النظام جاهز. تبدأ منين؟</h2><p class="sub">اختار الباقة، والكابتن يبدأ يوجّه جسمك من أول أسبوع.</p>
+<div class="pk"><div><h3>أونلاين</h3><p>برنامج مخصص + متابعة أسبوعية</p></div><div class="pr">1,200 EGP</div></div>
+<div class="pk hl"><div><h3>تحدي 12 أسبوع</h3><p>برنامج + تغذية + متابعة يومية</p></div><div class="pr">3,000 EGP</div></div>
+<div class="pk"><div><h3>1 على 1</h3><p>تدريب شخصي في الجيم</p></div><div class="pr">400 EGP</div></div>
+<a id="book" class="cta" href="#">ابعتلي على واتساب</a></section>
+<footer>© كابتن زياد · القاهرة · بيانات وصور تجريبية</footer>
+<script>
+(function(){function go(){var s=document.createElement('script');s.src='app.min.js?v=1';s.onerror=function(){var l=document.getElementById('load');if(l)l.textContent='تعذر تحميل المجسم، جرّب تاني'};document.body.appendChild(s)}
+addEventListener('error',function(e){if(e.target===window||!e.target){var l=document.getElementById('load');if(l&&!window.__ok)l.textContent='المجسم ثلاثي الأبعاد مش مدعوم على الجهاز ده'}});
+if(document.readyState==='complete')setTimeout(go,50);else addEventListener('load',function(){setTimeout(go,50)})})();
+</script>
+</body></html>
